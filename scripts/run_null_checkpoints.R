@@ -3,11 +3,12 @@
 ## mc.cores.outer to 1; mclapply produces a fork-safety crash.
 ## Run from the repository root: Rscript scripts/run_null_checkpoints.R
 ## For a quick test set MR_NBATCH and MR_NBATCHES, e.g. MR_NBATCH=2 MR_NBATCHES=1
+## On Linux set MR_CORES to run simulated datasets in parallel (leave at 1 on macOS)
 
 .sourced_by_run_null <- TRUE
 source("scripts/mrdebunk.R")
 
-mc.cores.outer <- 1L
+mc.cores.outer <- as.integer(Sys.getenv("MR_CORES", "1"))
 N.batch <- as.integer(Sys.getenv("MR_NBATCH", "100"))
 N.batches <- as.integer(Sys.getenv("MR_NBATCHES", "10"))
 J <- 20L
