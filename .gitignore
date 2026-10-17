@@ -9,11 +9,11 @@
 .Rproj.user/
 *.Rcheck/
 
-# Knit intermediates (render should be reproducible from source; don't
-# commit generated PDFs/caches from local test-renders)
+# Knit intermediates (render should be reproducible from source). The
+# rendered MRstatmeth.pdf IS committed, so reviewers can read it or feed it
+# to Paper2Skill without rendering.
 *_files/
 *_cache/
-MRstatmeth.pdf
 MRstatmeth.tex
 MRstatmeth.log
 MRstatmeth.aux

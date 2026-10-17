@@ -5,7 +5,8 @@
 #   make build        -> render MRstatmeth.Rmd to PDF from the precomputed results
 #   make deps-sim     -> install the additional R/Python packages needed to rerun simulations
 #   make simulations  -> rerun the null and non-null simulations, then re-render
-#   make clean        -> remove rendered/intermediate LaTeX output and simulation checkpoints
+#   make clean        -> remove intermediate LaTeX output and simulation checkpoints
+#                        (keeps the committed MRstatmeth.pdf)
 
 RSCRIPT    := Rscript --vanilla
 MANUSCRIPT := MRstatmeth.Rmd
@@ -41,7 +42,7 @@ simulations: deps-sim
 
 clean:
 	@echo ">>> Cleaning rendered output and simulation checkpoints..."
-	rm -f MRstatmeth.pdf MRstatmeth.tex MRstatmeth.log MRstatmeth.aux \
+	rm -f MRstatmeth.tex MRstatmeth.log MRstatmeth.aux \
 	      MRstatmeth.out MRstatmeth.knit.md MRstatmeth.loc MRstatmeth.soc
 	rm -rf MRstatmeth_files
 	rm -f MRteststats_*_batch*.RDS
