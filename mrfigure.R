@@ -3,6 +3,8 @@ library(ggplot2)
 require(matrixStats)
 require(ggrepel)
 
+set.seed(12345)
+
 mean.ratio.delta <- function(alpha, se.alpha, gamma) {
     return( se.alpha^2 * gamma / alpha^3 )
 }

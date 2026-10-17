@@ -30,6 +30,10 @@ MRstatmeth.knit.md
 *.css
 *.tmp
 
+# list-of-changes files written by the LaTeX changes package
+*.loc
+*.soc
+
 # Simulation checkpoints written by scripts/run_*_checkpoints.R
 # (the two summary files read by the manuscript are committed explicitly)
 MRteststats_*_batch*.RDS

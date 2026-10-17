@@ -42,6 +42,6 @@ simulations: deps-sim
 clean:
 	@echo ">>> Cleaning rendered output and simulation checkpoints..."
 	rm -f MRstatmeth.pdf MRstatmeth.tex MRstatmeth.log MRstatmeth.aux \
-	      MRstatmeth.out MRstatmeth.knit.md
+	      MRstatmeth.out MRstatmeth.knit.md MRstatmeth.loc MRstatmeth.soc
 	rm -rf MRstatmeth_files
 	rm -f MRteststats_*_batch*.RDS
