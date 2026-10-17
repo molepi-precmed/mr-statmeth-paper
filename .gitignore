@@ -1,0 +1,40 @@
+# OS/editor cruft
+.DS_Store
+*.swp
+*~
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+
+# Knit intermediates (render should be reproducible from source; don't
+# commit generated PDFs/caches from local test-renders)
+*_files/
+*_cache/
+MRstatmeth.pdf
+MRstatmeth.tex
+MRstatmeth.log
+MRstatmeth.aux
+MRstatmeth.out
+MRstatmeth.knit.md
+
+# tex4ht intermediates
+*.4ct
+*.4tc
+*.idv
+*.lg
+*.xref
+*.dvi
+*.css
+*.tmp
+
+# Simulation checkpoints written by scripts/run_*_checkpoints.R
+# (the two summary files read by the manuscript are committed explicitly)
+MRteststats_*_batch*.RDS
+
+# Never allow copyrighted third-party papers/supplements from the
+# sampled-papers review into this repo
+*.bak
+sampledpapers/
