@@ -1,0 +1,5 @@
+Test,Mean squared error,Mean squared standard error of estimator,Statistical power to detect at p < 0.001
+Marginal likelihood (unregularized horseshoe as in MR-HORSE),0.0011,0.0019,0.95
+Marginal likelihood (regularized horseshoe),0.0015,0.0025,0.90
+Random effects IVW,0.0058,0.0069,0.71
+MR-Egger,0.0421,0.0386,0.17

@@ -1,0 +1,11 @@
+Test,N,Variance of test statistic,"Number of tests with p < 0.001, out of 1000",Ratio of observed to nominal Type 1 error rate
+Marginal likelihood (unregularized horseshoe as in MR-HORSE),1000,0.5,0,0
+Marginal likelihood (regularized horseshoe),1000,0.5,0,0
+MR-Egger,1000,1.4,13,13
+MR-PRESSO Raw,1000,1.5,4,4
+Random effects IVW,1000,1.5,10,10
+MR-RAPS,1000,3.4,17,17
+MR-PRESSO outlier-corrected,1000,4.9,34,34
+Weighted median Bowden (2016),1000,5.3,72,72
+Weighted mode Hartwig (2017),1000,6.5,76,76
+Fixed-effect IVW,1000,46.7,542,542
