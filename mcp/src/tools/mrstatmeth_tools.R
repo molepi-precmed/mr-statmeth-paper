@@ -91,10 +91,6 @@ op_simulation_results <- function(input) {
 
 op_protein_standard_errors <- function(input) {
     rows <- fread("t1d_standarderrorsMR.csv")
-    ## minus signs in the estimates are stored as "+AC0-" (UTF-7 encoding)
-    est <- c("Estimate.Scot", "Estimate.UKBB")
-    rows[, (est) := lapply(.SD, function(x) as.numeric(sub("+AC0-", "-", x, fixed = TRUE))),
-         .SDcols = est]
     if (!is.null(input$gene)) rows <- rows[Gene == input$gene]
     list(n = nrow(rows), rows = rows)
 }
