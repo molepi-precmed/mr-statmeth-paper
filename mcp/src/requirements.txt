@@ -1,0 +1,3 @@
+# Runtime requirements for the mr-statmeth-paper MCP server.
+# The R packages called by the server are listed in mcp/USAGE.md.
+fastmcp==4.0.3

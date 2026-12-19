@@ -10,7 +10,7 @@
 *.Rcheck/
 
 # Knit intermediates (render should be reproducible from source). The
-# rendered MRstatmeth.pdf IS committed, so reviewers can read it or feed it
+# rendered MRstatmeth.pdf IS committed, so readers can read it or feed it
 # to Paper2Skill without rendering.
 *_files/
 *_cache/
@@ -42,3 +42,7 @@ MRteststats_*_batch*.RDS
 # sampled-papers review into this repo
 *.bak
 sampledpapers/
+
+# MCP server environment
+mcp/.venv/
+__pycache__/
